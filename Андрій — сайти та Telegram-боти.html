@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Андрій — сайти та Telegram-боти</title>
+<meta name="claude:search" content="Односторінкове портфоліо веб-розробника Андрія українською: сайти та Telegram-боти для запису. Кейси сайтів з розбором у модальному вікні, два кейси ботів, формати та ціни, форма заявки і Telegram. Строгий світлий швейцарський стиль, без темної теми.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F6F4;--ink:#141414;--muted:#555555;--line:#DCDCD8;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Inter,"Helvetica Neue",Helvetica,Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.lab{font-size:13px;color:var(--muted)}
+.u{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.hd{background:var(--bg);border-bottom:1px solid var(--line)}
+.hg{display:grid;grid-template-columns:1fr auto;grid-template-areas:"b r" "n n";align-items:center;gap:0 16px}
+.br{grid-area:b;font-weight:600;text-decoration:none;padding:15px 0}
+.rt{grid-area:r;display:flex;align-items:center;gap:14px;font-size:14px}
+.st{display:none;align-items:center;gap:8px;color:var(--muted)}
+.st i{width:7px;height:7px;background:var(--ink);display:block}
+.nv{grid-area:n;display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line)}
+.nv a{flex:none;text-decoration:none;color:var(--muted);font-size:14px;padding:11px 0}
+.nv a:hover{color:var(--ink)}
+@media(min-width:760px){.st{display:flex}}
+@media(min-width:900px){.hd{position:sticky;top:env(safe-area-inset-top,0px);z-index:5}.hg{grid-template-columns:1fr auto 1fr;grid-template-areas:"b n r"}.nv{border:0;justify-content:center;gap:28px}.nv a{font-size:15px;padding:12px 0}.rt{justify-self:end}}
+.hero{padding:clamp(30px,11vw,140px) 0 clamp(34px,9vw,110px)}
+h1{margin:0;font-weight:600;font-size:clamp(28px,5.4vw,60px);line-height:1.04;letter-spacing:-.04em;text-wrap:balance}
+.hero p{margin:clamp(14px,4vw,40px) 0 0;max-width:56ch;color:var(--muted);font-size:clamp(16px,2vw,19px)}
+.hero p+p{margin-top:12px}
+section{padding-bottom:clamp(34px,9vw,110px)}
+.h{border-top:1px solid var(--line);padding-top:12px;margin-bottom:clamp(12px,3vw,34px)}
+h2{margin:6px 0 0;font-weight:600;font-size:clamp(24px,4.2vw,40px);line-height:1.08;letter-spacing:-.035em}
+.row{display:grid;grid-template-columns:30px 1fr 20px;grid-template-areas:"n t a" ". d .";gap:4px 12px;width:100%;text-align:left;font:inherit;color:inherit;background:none;border:0;border-top:1px solid var(--line);padding:18px 0}
+.row:last-of-type{border-bottom:1px solid var(--line)}
+.row:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.row .n{grid-area:n;color:var(--muted);font-size:14px;padding-top:3px}
+.row .t{grid-area:t}.row .d{grid-area:d;color:var(--muted);font-size:15px}.row .a{grid-area:a;text-align:right}
+.row b{font-weight:500;font-size:clamp(20px,3vw,28px);letter-spacing:-.025em}
+.row em{display:block;font-style:normal;font-size:13px;color:var(--muted)}
+@media(min-width:760px){.row{grid-template-columns:44px 1.1fr 1.5fr 24px;grid-template-areas:"n t d a";align-items:baseline;padding:24px 0}}
+.bots{display:grid;gap:44px}
+@media(min-width:840px){.bots{grid-template-columns:1fr 1fr;gap:56px}}
+.bots h3{margin:0 0 6px;font-weight:600;font-size:clamp(20px,2.6vw,26px);letter-spacing:-.025em}
+.bots dl{margin:0 0 6px}
+.bots dl div{border-top:1px solid var(--line);padding:14px 0}
+.bots dt,.dr dt{font-size:13px;color:var(--muted);margin-bottom:3px}
+.bots dd,.dr dd{margin:0}
+.btn{display:inline-block;font:500 16px/1 Inter,sans-serif;color:var(--bg);background:var(--ink);border:1px solid var(--ink);padding:16px 22px;text-decoration:none}
+.btn:hover{background:var(--bg);color:var(--ink)}
+.btn.o{background:none;color:var(--ink);border-color:var(--line)}
+.btn.o:hover{border-color:var(--ink)}
+.pr{display:grid;grid-template-columns:1fr auto;grid-template-areas:"n p" "d d" "t b";gap:4px 14px;align-items:baseline;border-top:1px solid var(--line);padding:16px 0}
+.pr:last-of-type{border-bottom:1px solid var(--line)}
+.pr.on{background:rgba(20,20,20,.04)}
+.pr b{grid-area:n;font-weight:500;font-size:clamp(18px,2.4vw,24px);letter-spacing:-.02em}
+.pr .d{grid-area:d;color:var(--muted);font-size:15px}
+.pr .p{grid-area:p;font-weight:500;white-space:nowrap}
+.pr .tm{grid-area:t;color:var(--muted);font-size:14px}
+.pr button{grid-area:b;justify-self:end;font:500 14px Inter,sans-serif;color:var(--ink);background:none;border:1px solid var(--ink);padding:9px 16px}
+.pr button:hover,.pr.on button{background:var(--ink);color:var(--bg)}
+@media(min-width:760px){.pr{grid-template-columns:1.3fr 1.7fr .8fr .8fr auto;grid-template-areas:"n d p t b";padding:20px 0}.pr .p{text-align:right}}
+.ord{display:grid;gap:30px}
+@media(min-width:840px){.ord{grid-template-columns:1fr 1.2fr;gap:64px}}
+.f{display:grid;gap:6px;font-size:14px;color:var(--muted);margin-bottom:14px}
+.f input,.f select,.f textarea{font:400 16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:0;padding:13px;width:100%;appearance:none;-webkit-appearance:none}
+.f select{background-image:none}
+.f textarea{min-height:84px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--ink);outline:0}
+.err{color:#9B2C1F;font-size:13px;min-height:1em}
+@media(max-width:759px){
+.row{padding:13px 0;gap:2px 10px}
+.row .t,.row .d{min-width:0}
+.row b{font-size:19px}
+.row em{display:none}
+.row .d{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px}
+.bots{gap:26px}
+.bots h3{font-size:19px;margin-bottom:4px}
+.bots dl div{padding:9px 0}
+.bots dd{font-size:15px;line-height:1.45}
+.bots .btn{padding:11px 16px;font-size:15px;margin-top:2px}
+.pr{padding:12px 0}
+.pr .d{font-size:14px}
+.ord{gap:20px}
+.hero p{font-size:16px}
+}
+footer{border-top:1px solid var(--line);padding:18px 0 34px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+dialog{width:min(620px,92vw);max-height:88vh;overflow:auto;border:1px solid var(--line);border-radius:0;background:var(--bg);color:var(--ink);padding:clamp(22px,4vw,36px)}
+dialog::backdrop{background:rgba(20,20,20,.5)}
+dialog h2{margin:6px 0 18px}
+.dr{border-top:1px solid var(--line);padding:13px 0}
+.x{float:right;font:400 14px Inter,sans-serif;color:var(--ink);background:none;border:0;text-decoration:underline;text-underline-offset:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hd"><div class="wrap hg">
+  <a class="br" href="#top">Андрій</a>
+  <nav class="nv" aria-label="Розділи"><a href="#cases">Кейси</a><a href="#bots">Боти</a><a href="#price">Товари і ціни</a><a href="#order">Оформлення</a></nav>
+  <div class="rt"><span class="st"><i></i>Приймаю нові проєкти</span><a class="u" href="https://t.me/hatoy" target="_blank" rel="noopener">@hatoy</a></div>
+</div></header>
+
+<main class="wrap" id="top">
+<div class="hero">
+  <h1>Сайти та Telegram-боти, які знімають рутину й приводять заявки</h1>
+  <p>Фокус на зрозумілій ціні та швидкому запуску: суму й терміни ви знаєте ще до початку роботи.</p>
+  <p>Кожен проєкт має давати бізнесу конкретну користь, а не просто гарну картинку.</p>
+</div>
+
+<section id="cases" aria-labelledby="c-h">
+  <div class="h"><span class="lab">01 / Сайти</span><h2 id="c-h">Кейси сайтів</h2></div>
+  <div id="cl"></div>
+</section>
+
+<section id="bots" aria-labelledby="b-h">
+  <div class="h"><span class="lab">02 / Боти</span><h2 id="b-h">Кейси ботів для запису</h2></div>
+  <div class="bots">
+    <article>
+      <h3>Запис у барбершоп / салон</h3>
+      <dl>
+        <div><dt>Проблема</dt><dd>Записи в директі й дзвінками: адміністратор тонув у питаннях «коли вільно?».</dd></div>
+        <div><dt>Як працює бот</dt><dd>Клієнт обирає послугу, майстра й слот, лишає контакт і отримує підтвердження. Нагадування за 2 години, майстру — сповіщення.</dd></div>
+        <div><dt>Підсумок</dt><dd>Клієнт записується сам, а власник бачить усі записи в одному чаті.</dd></div>
+      </dl>
+      <a class="btn" href="https://t.me/hatoy" data-demo="KULT Barber, запис у барбершоп" target="_blank" rel="noopener">Відкрити демо в Telegram</a>
+    </article>
+    <article>
+      <h3>Запис на сервіс / детейлінг</h3>
+      <dl>
+        <div><dt>Проблема</dt><dd>Ціна залежить від авто й послуг, тож кожна заявка тонула в листуванні.</dd></div>
+        <div><dt>Як працює бот</dt><dd>Клієнт обирає клас авто та послуги, одразу бачить суму, обирає вікно й лишає контакт. Нагадування за 2 години, власнику — сповіщення.</dd></div>
+        <div><dt>Підсумок</dt><dd>Менеджер отримує готову заявку й лише підтверджує.</dd></div>
+      </dl>
+      <a class="btn" href="https://t.me/hatoy" data-demo="APEX Detail, запис на детейлінг" target="_blank" rel="noopener">Відкрити демо в Telegram</a>
+    </article>
+  </div>
+</section>
+
+<section id="price" aria-labelledby="p-h">
+  <div class="h"><span class="lab">03 / Товари і ціни</span><h2 id="p-h">Формати й ціни</h2></div>
+  <div id="pl"></div>
+  <p class="lab" style="margin:14px 0 0">Ціни орієнтовні. Точну суму називаю після короткого брифу.</p>
+</section>
+
+<section id="order" aria-labelledby="o-h">
+  <div class="h"><span class="lab">04 / Оформлення</span><h2 id="o-h">Заявка</h2></div>
+  <div class="ord">
+    <div>
+      <p style="margin:0 0 22px;max-width:36ch;color:var(--muted)">Оберіть позицію в списку цін або прямо у формі та вкажіть, як з вами зв’язатися. Найшвидше відповідаю в Telegram.</p>
+      <a class="btn o" href="https://t.me/hatoy" target="_blank" rel="noopener">Написати в Telegram @hatoy</a>
+    </div>
+    <div>
+      <div id="fb">
+        <label class="f">Позиція<select id="pos"></select></label>
+        <label class="f">Ім’я<input id="nm" autocomplete="name"><span class="err" id="e1"></span></label>
+        <label class="f">Telegram або телефон<input id="ct" autocomplete="off" placeholder="@username або +380…"><span class="err" id="e2"></span></label>
+        <label class="f">Коментар (необов’язково)<textarea id="cm" placeholder="Чим займається бізнес і що потрібно"></textarea></label>
+        <button class="btn" id="go" type="button">Сформувати заявку</button>
+      </div>
+      <div id="dn" hidden role="status">
+        <h3 style="margin:0 0 8px;font-weight:600;font-size:24px;letter-spacing:-.025em">Заявку сформовано</h3>
+        <p id="ds" style="margin:0 0 20px;color:var(--muted)"></p>
+        <a class="btn" id="tg2" href="https://t.me/hatoy" target="_blank" rel="noopener">Відправити в Telegram</a>
+        <button class="x" id="back" type="button" style="float:none;margin-left:16px">Змінити</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="wrap"><span>Андрій / веб-розробник</span><a class="u" href="https://t.me/hatoy" target="_blank" rel="noopener">@hatoy</a></footer>
+
+<dialog id="dlg" aria-labelledby="dh"><button class="x" id="cl2" type="button">Закрити</button><div id="dc"></div></dialog>
+
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const CS=[
+{n:"Паяльня",s:"ремонт і тюнінг гаджетів",d:"Інтерактивний підбір ремонту",
+ t:"Замінити текстовий прайс-лист: клієнти плуталися в цінах і постійно дзвонили, щоб уточнити вартість під свою модель.",
+ r:"Інтерактивний вибір пристрою з клікабельними вузлами (екран, батарея, плата) і калькулятор апгрейду з миттєвим перерахунком.",
+ e:"Людина сама збирає конфігурацію й бачить орієнтовну вартість до відправки заявки, тож заявки приходять уже з розумінням ціни.",
+ u:"https://claude.ai/artifact/5sH29u1nJwcD2FXTBbopnM"},
+{n:"MONO ROAST",s:"обсмажувальня та кав’ярня",d:"Вітрина зерна в два кліки",
+ t:"Приймати замовлення на зерно без листування в директі: частина покупців відвалювалася на етапі уточнення ваги та помолу.",
+ r:"Компактна вітрина сортів із вибором фасування (250 г / 1 кг) і оформленням замовлення в два кліки.",
+ e:"Шлях до замовлення скоротився з довгої переписки до 20 секунд на сайті.",u:""},
+{n:"VERTA",s:"меблева майстерня",d:"Сайт із каталогом і заявкою",
+ t:"Перенести майстерню з однієї сторінки в соцмережі на сайт, де видно вироби, ціни й терміни.",
+ r:"П’ять сторінок: головна, каталог, сторінка виробу з розмірами й термінами, про майстерню, контакти. Єдиний шаблон виробу й заявка з вибором виробу.",
+ e:"Клієнт за три кліки доходить від головної до заявки на конкретний виріб, а нові вироби додаються за готовим шаблоном без втручання у верстку.",u:""}
+];
+const PL=[
+["Лендінг","Одна сторінка: що пропонуєте, для кого, як замовити.","від 12 000 ₴","5–7 днів"],
+["Багатосторінковий сайт (5–6 сторінок)","Головна, послуги, кейси, про вас, контакти. Єдина навігація.","від 28 000 ₴","2–3 тижні"],
+["Інтернет-вітрина / товари","Каталог із фільтрами, картка товару, кошик, оплата або заявка.","від 40 000 ₴","3–4 тижні"],
+["Telegram-бот для запису","Послуга, майстер, час, підтвердження, нагадування, сповіщення власнику.","від 15 000 ₴","5–10 днів"]
+];
+$("#cl").innerHTML=CS.map((c,i)=>`<button class="row" type="button" data-i="${i}" aria-haspopup="dialog"><span class="n">0${i+1}</span><span class="t"><b>${c.n}</b><em>${c.s}</em></span><span class="d">${c.d}</span><span class="a" aria-hidden="true">→</span></button>`).join("");
+const dlg=$("#dlg");
+$("#cl").onclick=e=>{const b=e.target.closest(".row");if(!b)return;const c=CS[+b.dataset.i];
+ $("#dc").innerHTML=`<span class="lab">${c.s}</span><h2 id="dh">${c.n}</h2>
+ <dl style="margin:0"><div class="dr"><dt>Задача</dt><dd>${c.t}</dd></div><div class="dr"><dt>Рішення</dt><dd>${c.r}</dd></div><div class="dr"><dt>Бізнес-ефект</dt><dd>${c.e}</dd></div></dl>
+ <p style="margin:18px 0 0">${c.u?`<a class="u" href="${c.u}" target="_blank" rel="noopener">Дивитись проєкт ↗</a>`:`<a class="u" href="https://t.me/hatoy" target="_blank" rel="noopener">Показати демо за запитом ↗</a>`}</p>`;
+ dlg.showModal()};
+$("#cl2").onclick=()=>dlg.close();
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+
+$("#pl").innerHTML=PL.map(p=>`<div class="pr" data-n="${esc(p[0])}"><b>${p[0]}</b><span class="d">${p[1]}</span><span class="p">${p[2]}</span><span class="tm">${p[3]}</span><button type="button">Обрати</button></div>`).join("");
+$("#pos").innerHTML=PL.map(p=>`<option>${p[0]}</option>`).join("")+"<option>Ще не знаю, потрібна порада</option>";
+function mark(){document.querySelectorAll(".pr").forEach(r=>{const on=r.dataset.n===$("#pos").value;r.classList.toggle("on",on);r.querySelector("button").textContent=on?"Обрано":"Обрати"})}
+$("#pl").onclick=e=>{const r=e.target.closest(".pr");if(!r||!e.target.closest("button"))return;$("#pos").value=r.dataset.n;mark();$("#order").scrollIntoView()};
+$("#pos").onchange=mark;mark();
+
+$("#go").onclick=()=>{const n=$("#nm").value.trim(),c=$("#ct").value.trim(),m=$("#cm").value.trim();
+ $("#e1").textContent=n?"":"Вкажіть ім’я.";
+ $("#e2").textContent=c.length>=3?"":"Залиште Telegram або телефон, щоб я міг відповісти.";
+ if(!n||c.length<3)return;
+ const tx=`Привіт! Я ${n}. Хочу: ${$("#pos").value}. Контакт: ${c}.`+(m?` Коментар: ${m}`:"");
+ $("#tg2").href="https://t.me/hatoy?text="+encodeURIComponent(tx);
+ $("#ds").textContent=`${$("#pos").value}. Контакт: ${c}. Натисніть кнопку нижче: відкриється чат із готовим текстом, лишиться надіслати.`;
+ $("#fb").hidden=true;$("#dn").hidden=false};
+$("#back").onclick=()=>{$("#dn").hidden=true;$("#fb").hidden=false};
+document.querySelectorAll("[data-demo]").forEach(a=>a.href="https://t.me/hatoy?text="+encodeURIComponent("Хочу подивитись демо-бота: "+a.dataset.demo));
+</script>
+</body>
+</html>
